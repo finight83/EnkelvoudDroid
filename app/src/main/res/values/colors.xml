@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Palette shared with the PC / server / node dashboards. -->
+<resources>
+    <color name="evd_bg">#07070F</color>
+    <color name="evd_bg_glow_violet">#5C4B2BFF</color>
+    <color name="evd_bg_glow_blue">#401F8FFF</color>
+    <color name="evd_card">#12FFFFFF</color>
+    <color name="evd_card_strong">#1FFFFFFF</color>
+    <color name="evd_hairline">#24FFFFFF</color>
+    <color name="evd_text">#F4F5FB</color>
+    <color name="evd_muted">#B3B9D1</color>
+    <color name="evd_accent">#9DB6FF</color>
+    <color name="evd_accent_alt">#B48CFF</color>
+    <color name="evd_on_accent">#0B0A16</color>
+    <color name="evd_ok">#4ADE80</color>
+    <color name="evd_warn">#FBBF24</color>
+    <color name="evd_danger">#FF6B81</color>
+</resources>

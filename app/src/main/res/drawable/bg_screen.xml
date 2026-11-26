@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Deep indigo base with two soft radial glows, like the web dashboards. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/evd_bg" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="340dp"
+                android:centerX="0.18"
+                android:centerY="0.05"
+                android:startColor="@color/evd_bg_glow_violet"
+                android:endColor="#0007070F" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="320dp"
+                android:centerX="0.95"
+                android:centerY="0.95"
+                android:startColor="@color/evd_bg_glow_blue"
+                android:endColor="#0007070F" />
+        </shape>
+    </item>
+</layer-list>

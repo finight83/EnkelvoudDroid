@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Enkelvoud Server</string>
+    <string name="title">Enkelvoud Server</string>
+    <string name="subtitle">Streams mic to ESP32 players on 239.255.42.99</string>
+    <string name="status_label">Status</string>
+    <string name="start_server">Start Server</string>
+    <string name="stop_server">Stop Server</string>
+</resources>

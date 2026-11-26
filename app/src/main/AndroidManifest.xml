@@ -13,8 +13,8 @@
 
     <application
         android:allowBackup="true"
-        android:label="Enkelvoud Server"
-        android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+        android:label="@string/app_name"
+        android:theme="@style/Theme.Enkelvoud">
 
         <activity
             android:name=".MainActivity"

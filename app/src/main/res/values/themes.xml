@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same clean glass language as the web dashboards: deep indigo base,
+         one rounded card, pill buttons, hairline strokes. -->
+    <style name="Theme.Enkelvoud" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/evd_accent</item>
+        <item name="colorOnPrimary">@color/evd_on_accent</item>
+        <item name="colorSecondary">@color/evd_accent_alt</item>
+        <item name="colorOnSecondary">@color/evd_on_accent</item>
+        <item name="colorSurface">@color/evd_bg</item>
+        <item name="colorOnSurface">@color/evd_text</item>
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/evd_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">@color/evd_text</item>
+        <item name="android:textColorSecondary">@color/evd_muted</item>
+    </style>
+</resources>
